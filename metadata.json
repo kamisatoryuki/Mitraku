@@ -1,0 +1,6 @@
+{
+  "name": "Mitraku",
+  "description": "Aplikasi kemitraan UMKM untuk menemukan penawaran mitra, mengajukan kerja sama, dan mengelola permintaan kemitraan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
